@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PREVIEW: remove this robots tag and the .mock-note banner when the site goes live. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Model Electric Inc. | Electrical Contractors &amp; Engineers in Norfolk, NE</title>
+<meta name="description" content="Residential, commercial, industrial and farm electrical work in Northeast Nebraska. Emergency service 24 hours a day, 7 days a week: (402) 371-7111.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Model Electric Inc.: contractors &amp; engineers, Norfolk, NE">
+<meta property="og:description" content="Residential, commercial, industrial and farm electrical work in Northeast Nebraska.">
+<meta property="og:image" content="assets/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Model Electric Inc.",
+  "description": "Electrical contractors and engineers: residential, commercial, industrial and farm electrical work in Northeast Nebraska.",
+  "telephone": "+1-402-371-7111",
+  "faxNumber": "+1-402-371-0747",
+  "email": "rkanter@modelelectric.com",
+  "url": "http://www.modelelectric.com/",
+  "image": "assets/share.jpg",
+  "address": { "@type": "PostalAddress", "streetAddress": "1506 N. 1st St", "addressLocality": "Norfolk", "addressRegion": "NE", "postalCode": "68701", "addressCountry": "US" },
+  "areaServed": "Northeast Nebraska",
+  "openingHours": "Mo-Fr 08:00-17:00"
+}
+</script>
+<style>
+  /* Colors from their header GIF (README.md): --green #33cc33 its circuit lines, --lime #6aec01 the glow behind the name,
+     on their black (#000000) page. --green-d darkens the green for text and buttons on white (WCAG AA). Oswald echoes the header's tall caps. */
+  :root {
+    --ink: #000;
+    --ink-2: #101410;
+    --green: #33cc33;
+    --green-d: #1d7a1d;
+    --green-dd: #155c15;
+    --lime: #6aec01;
+    --pale: #f3f8f1;
+    --text: #1c201c;
+    --muted: #4d564d;
+    --line: #dfe8dc;
+    --radius: 6px;
+    --sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --head: "Oswald", "Arial Narrow", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  body { margin: 0; font: 400 17px/1.6 var(--sans); color: var(--text); background: #fff; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--green-d); }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+  @media (max-width: 480px) { .wrap { padding: 0 16px; } }
+  .skip { position: absolute; left: -999px; top: 8px; background: #fff; padding: 8px 12px; z-index: 100; }
+  .skip:focus { left: 8px; }
+  :focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+  .mock-note { background: #fff4d6; color: #5c4400; font-size: 14px; text-align: center; padding: 7px 16px; border-bottom: 1px solid #ecd9a0; }
+
+  .site-head { position: sticky; top: 0; z-index: 50; background: var(--ink); border-bottom: 3px solid var(--green); }
+  .bar { display: flex; align-items: center; gap: 24px; height: 76px; }
+  .lockup { margin-right: auto; display: flex; align-items: center; }
+  .lockup img { height: 62px; width: auto; }
+  .nav { display: flex; gap: 22px; }
+  .nav a { color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; }
+  .nav a:hover { color: var(--lime); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; font: 600 17px/1 var(--head); letter-spacing: .03em; text-decoration: none; padding: 15px 22px; border-radius: var(--radius); border: 2px solid transparent; cursor: pointer; }
+  .btn-green { background: var(--green-d); color: #fff; }
+  .btn-green:hover { background: var(--green-dd); }
+  .btn-lime { background: var(--lime); color: var(--ink); }
+  .btn-lime:hover { background: #8af53a; }
+  .btn-ghost { border-color: rgba(255,255,255,.85); color: #fff; background: transparent; }
+  .btn-ghost:hover { background: rgba(255,255,255,.12); }
+  .head-call { padding: 12px 15px; font-size: 16px; white-space: nowrap; }
+  @media (max-width: 960px) { .nav { display: none; } }
+  @media (max-width: 560px) { .bar { height: 64px; gap: 10px; } .lockup img { height: 44px; } .head-call { padding: 11px 11px; font-size: 15px; } }
+
+  .hero { background: var(--ink); color: #fff; background-image: linear-gradient(90deg, transparent 39px, rgba(51,204,51,.18) 40px, transparent 41px), linear-gradient(0deg, transparent 39px, rgba(51,204,51,.10) 40px, transparent 41px); background-size: 80px 80px; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; padding-top: 48px; padding-bottom: 54px; }
+  @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 26px; padding-top: 28px; padding-bottom: 36px; } }
+  .kicker { font: 600 14px/1.2 var(--head); letter-spacing: .16em; text-transform: uppercase; color: var(--lime); margin: 0 0 12px; }
+  h1 { font: 600 clamp(34px, 4.6vw, 54px)/1.08 var(--head); margin: 0 0 16px; }
+  .hero p.sub { font-size: 19px; margin: 0 0 26px; color: #e4ebe4; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero figure { margin: 0; border-radius: 4px; overflow: hidden; box-shadow: 0 0 0 1px rgba(51,204,51,.5), 0 10px 30px rgba(0,0,0,.6); border-bottom: 6px solid var(--green); }
+  .hero figure img { width: 100%; }
+  .hero figcaption { background: var(--ink-2); color: #cfd8cf; font-size: 14px; padding: 8px 12px; }
+
+  .emerg { background: var(--lime); color: var(--ink); }
+  .emerg .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-top: 16px; padding-bottom: 16px; }
+  .emerg p { margin: 0; font-size: 18px; }
+  .emerg b { font: 600 21px/1.2 var(--head); letter-spacing: .02em; display: block; }
+  .emerg .btn { background: var(--ink); color: #fff; }
+
+  section { padding: 68px 0; }
+  @media (max-width: 640px) { section { padding: 48px 0; } }
+  .tint { background: var(--pale); }
+  .eyebrow { font: 600 14px/1.2 var(--head); letter-spacing: .16em; text-transform: uppercase; color: var(--green-d); margin: 0 0 8px; }
+  h2 { font: 600 clamp(30px, 3.6vw, 42px)/1.12 var(--head); margin: 0 0 14px; color: var(--ink); }
+  h3 { font: 600 21px/1.2 var(--head); margin: 0 0 6px; color: var(--ink); letter-spacing: .01em; }
+  .intro { color: var(--muted); max-width: 760px; margin: 0 0 30px; font-size: 18px; }
+
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .tabs button { font: 600 17px/1 var(--head); letter-spacing: .03em; padding: 13px 18px; border-radius: var(--radius); border: 2px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
+  .tabs button[aria-selected="true"] { background: var(--ink); color: var(--lime); }
+  @media (max-width: 520px) { .tabs { display: grid; grid-template-columns: 1fr 1fr; } }
+  .panel { background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--green); border-radius: var(--radius); padding: 22px 24px 24px; }
+  .panel[hidden] { display: none; }
+  .panel > p { margin: 0 0 18px; color: var(--muted); max-width: 820px; }
+  .groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 24px; }
+  @media (max-width: 860px) { .groups { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .groups { grid-template-columns: 1fr; } }
+  .groups h3 { font-size: 18px; color: var(--green-d); border-bottom: 2px solid var(--line); padding-bottom: 5px; margin-bottom: 8px; }
+  .groups ul { margin: 0; padding-left: 19px; }
+  .groups li { margin: 2px 0; }
+  .svc-note { margin: 18px 0 0; color: var(--muted); }
+
+  .fleet { display: grid; grid-template-columns: 1.4fr 1fr; gap: 36px; align-items: center; }
+  @media (max-width: 860px) { .fleet { grid-template-columns: 1fr; gap: 22px; } }
+  .trucks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .trucks figure { margin: 0; }
+  .trucks figure:first-child { grid-column: 1 / -1; }
+  .trucks img { width: 100%; border-radius: 4px; aspect-ratio: 435 / 323; object-fit: cover; }
+  .trucks figcaption { font-size: 14.5px; color: var(--muted); margin-top: 4px; }
+  .facts { list-style: none; padding: 0; margin: 0 0 20px; }
+  .facts li { padding: 10px 0 10px 30px; border-bottom: 1px solid var(--line); position: relative; font-weight: 600; }
+  .facts li::before { content: ""; position: absolute; left: 4px; top: 17px; width: 12px; height: 12px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 3px var(--green-d); }
+
+  .proj { columns: 3; column-gap: 28px; margin: 0; padding: 0; list-style: none; }
+  @media (max-width: 860px) { .proj { columns: 2; } }
+  @media (max-width: 480px) { .proj { columns: 1; } }
+  .proj li { break-inside: avoid; padding: 7px 0 7px 14px; border-left: 3px solid var(--green); margin-bottom: 6px; background: #fff; }
+  .more { margin-top: 10px; }
+  .more summary { cursor: pointer; font: 600 17px/1.3 var(--head); color: var(--green-d); padding: 10px 0; }
+
+  .assoc { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; }
+  @media (max-width: 860px) { .assoc { grid-template-columns: 1fr; gap: 24px; } }
+  .staff { list-style: none; padding: 0; margin: 0; }
+  .staff li { padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .staff b { display: block; color: var(--ink); }
+  .staff span { color: var(--muted); font-size: 15.5px; }
+  .staff a { font-weight: 600; word-break: break-word; }
+
+  .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 46px; align-items: start; }
+  @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+  .cinfo { list-style: none; padding: 0; margin: 0; }
+  .cinfo li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .cinfo small { display: block; font: 600 13px/1.2 var(--head); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+  .cinfo a, .cinfo .val { color: var(--ink); font-weight: 700; text-decoration: none; font-size: 18px; word-break: break-word; }
+  .form-card { background: var(--ink); color: #fff; border-radius: var(--radius); padding: 28px; border-top: 6px solid var(--green); }
+  .form-card h3 { color: #fff; font-size: 28px; margin: 0 0 4px; }
+  .form-card .hint { color: #d9e2d9; font-size: 16px; margin: 0 0 18px; }
+  .field { margin-bottom: 14px; }
+  .field > label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 6px; }
+  .field select, .field input[type=text], .field input[type=tel], .field textarea { width: 100%; font: 400 16px/1.3 var(--sans); padding: 12px; border: 1.5px solid #849084; border-radius: 5px; background: #fff; color: var(--text); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+  .form-card textarea { min-height: 92px; resize: vertical; }
+  .form-card .btn { width: 100%; }
+  .form-note { font-size: 14.5px; color: #d9e2d9; margin: 10px 0 0; text-align: center; }
+
+  .site-foot { background: var(--ink); color: #cfd8cf; font-size: 15.5px; padding: 32px 0 24px; border-top: 3px solid var(--green); }
+  .site-foot a { color: #fff; white-space: nowrap; }
+  .foot-links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; }
+  .foot-links a { text-decoration: none; }
+  .copy { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); }
+
+  .callbar { display: none; }
+  @media (max-width: 760px) {
+    .callbar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; box-shadow: 0 -4px 16px rgba(0,0,0,.3); }
+    .callbar a { display: block; text-align: center; padding: 14px 4px; font: 600 17px/1.2 var(--head); text-decoration: none; background: var(--green-d); color: #fff; }
+    .callbar a + a { background: var(--lime); color: var(--ink); }
+    body { padding-bottom: 56px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mock-note">Preview made for Model Electric Inc. from the text and photos on their current site. Not live yet.</div>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="lockup" href="#top" aria-label="Model Electric Inc., home"><img src="assets/img/logo.webp" alt="Model Electric Inc. Contractors &amp; Engineers" width="340" height="102"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#equipment">Equipment</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-green head-call" href="tel:+14023717111">(402) 371-7111</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Norfolk, NE · Contractors &amp; Engineers</p>
+        <h1>Electrical work for Northeast Nebraska, from one outlet to a whole plant.</h1>
+        <p class="sub">Residential, commercial, industrial and farm electrical service. We do any type of electrical work, from adding an outlet for your TV to wiring your new house, with complete electrical design for commercial projects.</p>
+        <div class="actions">
+          <a class="btn btn-lime" href="#estimate">Request an estimate</a>
+          <a class="btn btn-ghost" href="tel:+14023717111">Call (402) 371-7111</a>
+        </div>
+      </div>
+      <figure><img src="assets/img/digger.webp" alt="Model Electric's digger truck, white with an orange boom lettered Model Electric Inc., parked in a field" width="435" height="323">
+        <figcaption>Our digger truck</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="emerg">
+    <div class="wrap">
+      <p><b>Electrical emergency? We answer 24/7.</b>Call anytime, 24 hours a day, 7 days a week, to be connected with one of our top electricians.</p>
+      <a class="btn" href="tel:+14023717111">Call (402) 371-7111</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">Services</p>
+      <h2>What we do</h2>
+      <p class="intro">Above all, we are committed to nothing except complete excellence in our work. Pick the kind of work you need:</p>
+      <div class="tabs" role="tablist" aria-label="Service areas">
+        <button role="tab" id="t-res" aria-controls="p-res" aria-selected="true">Residential</button>
+        <button role="tab" id="t-com" aria-controls="p-com" aria-selected="false">Commercial</button>
+        <button role="tab" id="t-ind" aria-controls="p-ind" aria-selected="false">Industrial</button>
+        <button role="tab" id="t-farm" aria-controls="p-farm" aria-selected="false">Farm</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-res" aria-labelledby="t-res">
+        <p>We do any type of electrical work from adding an outlet for your TV to wiring your new house. We offer complete electrical turnkey service.</p>
+        <div class="groups">
+          <div><h3>Electrical</h3><ul><li>Electrical service change-overs</li><li>Electrical service repairs of any kind</li><li>House additions</li><li>Garages and sheds</li><li>Remodels</li><li>New construction</li></ul></div>
+          <div><h3>Security systems</h3><ul><li>Interior security installations</li><li>Exterior security installations</li><li>We feature Ademco security products</li></ul></div>
+          <div><h3>Life safety</h3><ul><li>Fire alarm systems</li></ul></div>
+          <div><h3>Communications systems</h3><ul><li>Cable TV wire and jack installations</li><li>Phone wire and jack installations</li><li>Computer wire and jack installations</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-com" aria-labelledby="t-com" hidden>
+        <p>Commercial electrical installations are our speciality. We provide fast, dependable, respectable service to any commercial company in the Northeast Nebraska area. If you have a special need, do not hesitate to contact us.</p>
+        <div class="groups">
+          <div><h3>Electrical</h3><ul><li>General service maintenance</li><li>Complete electrical design of any project</li><li>Remodels</li><li>Additions</li><li>New construction</li><li>Complete motor service</li><li>Light pole bases</li><li>Complete lighting design, indoor and outdoor</li><li>Wells</li><li>Pumps</li><li>Transfer switches</li><li>Motor control centers</li><li>Any control system</li><li>70' boom truck service</li></ul></div>
+          <div><h3>Security systems</h3><ul><li>Interior security systems</li><li>Exterior security systems</li><li>We feature Ademco security products</li></ul>
+            <h3 style="margin-top:16px">Life safety</h3><ul><li>Complete fire detection installation</li></ul></div>
+          <div><h3>Communications systems</h3><ul><li>Cable TV wire and jack installation</li><li>Phone wire and jack installation</li><li>Computer network wire and jack installation</li></ul>
+            <h3 style="margin-top:16px">Underground services</h3><ul><li>Trenching services</li><li>Vibrating plow service</li><li>Pole bases up to 48"</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-ind" aria-labelledby="t-ind" hidden>
+        <p>Industrial services are what we have devoted a special part of our company to.</p>
+        <div class="groups">
+          <div><h3>Electrical</h3><ul><li>General service maintenance</li><li>Additions</li><li>New construction</li><li>Complete motor installation and maintenance</li><li>Light pole bases</li><li>Complete lighting design</li><li>Wells</li><li>Pumps</li><li>High voltage terminations</li><li>Motor control centers</li><li>Any control system</li><li>70' boom truck service</li></ul></div>
+          <div><h3>Security systems</h3><ul><li>Interior security systems</li><li>Exterior security systems</li><li>We feature Ademco security products</li></ul>
+            <h3 style="margin-top:16px">Life safety</h3><ul><li>Complete fire detection installation</li></ul></div>
+          <div><h3>Communications systems</h3><ul><li>Cable TV wire and jack installation</li><li>Phone wire and jack installation</li><li>Computer network wire and jack installation</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-farm" aria-labelledby="t-farm" hidden>
+        <p>We offer complete farm service for any need you may have. Anything from irrigation pump maintenance to adding light or power to your outfit, we can do it. We offer turn-key service on any electrical project you might have.</p>
+        <div class="groups">
+          <div><h3>Electrical</h3><ul><li>General service maintenance</li><li>Complete electrical design of any project</li><li>Remodels</li><li>Additions</li><li>New construction</li><li>Complete motor service</li><li>Light pole bases</li><li>Complete lighting design, indoor and outdoor</li><li>Wells</li><li>Pumps</li><li>Transfer switches</li><li>Motor control centers</li><li>Any control systems</li><li>70' boom truck service</li></ul></div>
+          <div><h3>Security systems</h3><ul><li>Interior security systems</li><li>Exterior security systems</li><li>We feature Ademco security products</li></ul>
+            <h3 style="margin-top:16px">Life safety</h3><ul><li>Complete fire detection installation</li></ul></div>
+          <div><h3>Communications systems</h3><ul><li>Cable TV wire and jack installation</li><li>Phone wire and jack installation</li><li>Computer network wire and jack installation</li></ul>
+            <h3 style="margin-top:16px">Underground services</h3><ul><li>Trenching services</li><li>Vibrating plow service</li><li>Pole bases up to 48"</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipment" class="tint">
+    <div class="wrap fleet">
+      <div class="trucks">
+        <figure><img src="assets/img/digger.webp" alt="The Model Electric digger truck with its orange boom" width="435" height="323" loading="lazy"><figcaption>Digger truck</figcaption></figure>
+        <figure><img src="assets/img/boom.webp" alt="Model Electric's green 70 foot boom truck" width="155" height="115" loading="lazy"><figcaption>70' boom truck</figcaption></figure>
+        <figure><img src="assets/img/pickup.webp" alt="A white Model Electric service pickup with a utility bed and ladder rack" width="152" height="107" loading="lazy"><figcaption>Company truck</figcaption></figure>
+      </div>
+      <div>
+        <p class="eyebrow">Equipment</p>
+        <h2>Our own trucks for the big jobs</h2>
+        <ul class="facts">
+          <li>70' boom truck service</li>
+          <li>Pole bases up to 48"</li>
+          <li>Trenching services</li>
+          <li>Vibrating plow service</li>
+        </ul>
+        <a class="btn btn-green" href="#estimate">Ask about a job</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <p class="eyebrow">Projects</p>
+      <h2>Work we've done across Northeast Nebraska</h2>
+      <p class="intro">We have worked hard to earn the respect and loyalty of our customers. These are some of the projects we have completed:</p>
+      <ul class="proj">
+        <li>Neihardt Hall</li><li>Wisner Sewage Treatment Plant</li><li>Newman Grove Water Tower</li><li>The Oaks Assisted Living Facility</li>
+        <li>HyVee East</li><li>Menards</li><li>Culvers</li><li>Northeast Nebraska Surgi Center</li>
+        <li>Faith Regional Health Services North Office Building</li><li>Norfolk Medical Group</li><li>Benjamin Plaza</li>
+        <li>Norfolk Middle School</li><li>Alegent Health Heart Institute</li><li>Lutheran High Northeast</li><li>Tilden Public Library</li>
+        <li>Wisner Manor Assisted Living</li><li>Norfolk Arts Center</li>
+      </ul>
+      <details class="more">
+        <summary>Show all completed projects</summary>
+        <ul class="proj">
+          <li>Leigh Elementary School</li><li>Northeast Community College Student Center</li><li>Creighton Public Library</li>
+          <li>Earl May Gardening Center</li><li>Insurance Associates</li><li>Waldbaums Big Red Barns</li><li>Winside Fire Station</li>
+          <li>Tires Plus</li><li>Bath &amp; Body Works</li><li>Dr. Karmazin's Office</li><li>Pierce Telephone Building</li>
+          <li>O'Neill Recycling Facility Complex</li><li>Norfolk Specialties</li><li>Woodland Park Elementary School</li>
+          <li>Weigand Marina Facility</li><li>Boss Tanning</li><li>Pierce Manor</li><li>Norfolk Waste Water Treatment Plant</li>
+          <li>MGM Dairy Farm, Wayne, Nebraska</li><li>Elkhorn Valley Bank</li><li>Oxygen Plant, Blytheville, Arkansas, MG Industries</li>
+          <li>NECC Drafting Dept. remodel</li><li>Madison High School ADA upgrade</li><li>Madison Elementary School addition</li>
+          <li>Healthworks remodel</li><li>First National Bank generator, Bloomfield, NE</li><li>Shaffer Pontiac showroom lights</li>
+          <li>Shelter Insurance, Meadows Plaza</li><li>Norfolk High School new electrical service</li><li>Menards III &amp; IV</li>
+          <li>West Point School parking lot lights</li><li>Anytime Fitness, Meadows Plaza</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section id="about" class="tint">
+    <div class="wrap assoc">
+      <div>
+        <p class="eyebrow">About us</p>
+        <h2>Model Electric Inc., Norfolk</h2>
+        <p>Electrical contractors and engineers at 1506 N. 1st St in Norfolk. Commercial work is our speciality, and we serve homes, industry and farms across Northeast Nebraska too.</p>
+        <p>Model Electric is associated with many organizations, including Associated Builders and Contractors and the University of Nebraska.</p>
+      </div>
+      <div>
+        <h3>Our office staff</h3>
+        <p style="margin:0 0 6px;color:var(--muted)">Call or email any of our office staff with any questions that you may have.</p>
+        <ul class="staff">
+          <li><b>Rodney Kanter</b><span>President</span> · <a href="mailto:rkanter@modelelectric.com">rkanter@modelelectric.com</a></li>
+          <li><b>Jeff Jones</b><span>Vice President</span> · <a href="mailto:jjones@modelelectric.com">jjones@modelelectric.com</a></li>
+          <li><b>Jenna Beyer</b><span>Office Professional</span> · <a href="mailto:jbeyer@modelelectric.com">jbeyer@modelelectric.com</a></li>
+          <li><b>Kelly Pulley</b><span>Office Professional</span> · <a href="mailto:kpulley@modelelectric.com">kpulley@modelelectric.com</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact us</p>
+        <h2>Call or email us</h2>
+        <ul class="cinfo">
+          <li><small>Phone (in town, and 24/7 emergency service)</small><a href="tel:+14023717111">(402) 371-7111</a></li>
+          <li><small>Toll free</small><a href="tel:+18004407112">(800) 440-7112</a></li>
+          <li><small>General information</small><a href="mailto:rkanter@modelelectric.com">rkanter@modelelectric.com</a></li>
+          <li><small>Office hours</small><span class="val">8:00 am - 5:00 pm, Monday - Friday</span></li>
+          <li><small>Office</small><span class="val">1506 N. 1st St, Norfolk, NE 68701</span></li>
+          <li><small>Mail</small><span class="val">P.O. Box 98, Norfolk, NE 68702</span></li>
+          <li><small>Fax</small><span class="val">(402) 371-0747</span></li>
+        </ul>
+      </div>
+      <form class="form-card" id="estimate" novalidate>
+        <h3>Request an estimate</h3>
+        <p class="hint">A few lines about the job is plenty to start. For an emergency, call (402) 371-7111.</p>
+        <div class="two">
+          <div class="field"><label for="f-name">Name</label><input type="text" id="f-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="f-phone">Phone</label><input type="tel" id="f-phone" name="phone" required autocomplete="tel"></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="f-item">Type of work</label>
+            <select id="f-item" name="item"><option>Residential</option><option>Commercial</option><option>Industrial</option><option>Farm</option><option>Security or fire alarm</option><option>Something else</option></select>
+          </div>
+          <div class="field"><label for="f-area">Town</label><input type="text" id="f-area" name="area" placeholder="Norfolk, Madison, Wayne..." autocomplete="address-level2"></div>
+        </div>
+        <div class="field"><label for="f-msg">Tell us about it</label><textarea id="f-msg" name="details" placeholder="What needs doing, where, and when..."></textarea></div>
+        <button class="btn btn-lime" type="submit">Send estimate request</button>
+        <p class="form-note" id="f-note">Opens your email app with the details filled in. Or call (402) 371-7111.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div><b style="color:#fff">Model Electric Inc.</b> · Contractors &amp; Engineers · 1506 N. 1st St, Norfolk, NE 68701<br><a href="tel:+14023717111">(402) 371-7111</a> · <a href="tel:+18004407112">(800) 440-7112</a> · <a href="mailto:rkanter@modelelectric.com">rkanter@modelelectric.com</a></div>
+    <nav class="foot-links" aria-label="Footer"><a href="#services">Services</a><a href="#equipment">Equipment</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="copy">© <span id="yr">2026</span> Model Electric Inc.</div>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+14023717111">Call (402) 371-7111</a><a href="#estimate">Request estimate</a></div>
+
+<script>
+const $ = id => document.getElementById(id);
+// Service tabs: one panel at a time; arrow keys move between tabs.
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+function pick(t) {
+  for (const x of tabs) { const on = x === t; x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1; $(x.getAttribute("aria-controls")).hidden = !on; }
+}
+tabs.forEach((t, i) => {
+  t.addEventListener("click", () => pick(t));
+  t.addEventListener("keydown", e => {
+    const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; pick(n); n.focus(); }
+  });
+});
+pick(tabs[0]);
+// Estimate request: opens the visitor's email app addressed to Model Electric. Swap for a form service when the site goes live.
+function reqMailto() {
+  const v = id => $(id).value.trim();
+  const item = $("f-item").value;
+  const lines = [`Name: ${v("f-name")}`, `Phone: ${v("f-phone")}`, `Work: ${item}`];
+  if (v("f-area")) lines.push(`Town: ${v("f-area")}`);
+  if (v("f-msg")) lines.push("", v("f-msg"));
+  return "mailto:rkanter@modelelectric.com?subject=" + encodeURIComponent(`Estimate request: ${item} (${v("f-name")})`) + "&body=" + encodeURIComponent(lines.join("\n"));
+}
+$("estimate").addEventListener("submit", e => {
+  e.preventDefault();
+  const note = $("f-note");
+  if (!$("f-name").value.trim()) { note.textContent = "Please add your name."; $("f-name").focus(); return; }
+  if (!$("f-phone").value.trim()) { note.textContent = "Please add a phone number so we can reach you."; $("f-phone").focus(); return; }
+  note.textContent = "Opening your email app...";
+  window.location.href = reqMailto();
+});
+$("yr").textContent = new Date().getFullYear();
+</script>
+<script defer src="../count.js"></script>
+</body>
+</html>
