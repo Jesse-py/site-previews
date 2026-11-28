@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PREVIEW: remove this robots tag and the .mock-note banner when the site goes live. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Neves Weld &amp; Fab, Inc. | Welding &amp; Fabrication, Sacramento and Bay Area</title>
+<meta name="description" content="AWS and ASME certified welding and fabrication: pipe welding, structural steel, sanitary process, CNC plasma cutting and safety cone baskets. Serving the greater Sacramento and Bay Area. (916) 462-7100.">
+<meta name="theme-color" content="#333333">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Neves Weld &amp; Fab, Inc.: superior welding services">
+<meta property="og:description" content="Welding and fabrication in steel, stainless steel, aluminum and exotics, serving the greater Sacramento and Bay Area.">
+<meta property="og:image" content="assets/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Neves Weld & Fab, Inc.",
+  "description": "Welding and fabrication: pipe welding, structural steel, sanitary process, prototype development, CNC plasma cutting, tube fabrication, short run production and safety cone baskets.",
+  "telephone": "+1-916-462-7100",
+  "email": "nevesweldnfab@gmail.com",
+  "url": "https://nevesweldnfab.com/",
+  "image": "assets/share.jpg",
+  "areaServed": "Greater Sacramento and Bay Area",
+  "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "09:00", "closes": "17:00" }]
+}
+</script>
+<style>
+  /* Colors from their live site (computed styles, README.md): --green holds their heading red #e04a4a (kept the old variable names so the
+     layout matches the earlier build); --ink #333333 their header and contact bands; --green-d #b8302f is their red darkened so small text
+     passes WCAG AA on white. Quicksand headings and Mulish (Muli) body text, as on their site. */
+  :root {
+    --ink: #333333;
+    --ink-2: #1b1b1b;
+    --green: #e04a4a;
+    --green-d: #b8302f;
+    --pale: #f6f3f2;
+    --text: #232323;
+    --muted: #555555;
+    --line: #e4dddc;
+    --radius: 6px;
+    --head: "Quicksand", system-ui, sans-serif;
+    --sans: "Mulish", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  body { margin: 0; font: 400 16.5px/1.65 var(--sans); color: var(--text); background: #fff; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--green-d); }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+  @media (max-width: 480px) { .wrap { padding: 0 16px; } }
+  .skip { position: absolute; left: -999px; top: 8px; background: #fff; padding: 8px 12px; z-index: 100; }
+  .skip:focus { left: 8px; }
+  :focus-visible { outline: 3px solid #f5b400; outline-offset: 3px; }
+  .mock-note { background: #fff4d6; color: #5c4400; font-size: 14px; text-align: center; padding: 7px 16px; border-bottom: 1px solid #ecd9a0; }
+
+  .site-head { position: sticky; top: 0; z-index: 50; background: var(--ink); border-bottom: 4px solid var(--green); }
+  .bar { display: flex; align-items: center; gap: 24px; height: 72px; }
+  .lockup { margin-right: auto; display: flex; align-items: center; }
+  .lockup img { height: 54px; width: auto; }
+  .nav { display: flex; gap: 22px; }
+  .nav a { color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; }
+  .nav a:hover { color: var(--green); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; font: 800 16px/1 var(--sans); text-decoration: none; padding: 15px 22px; border-radius: var(--radius); border: 2px solid transparent; cursor: pointer; }
+  .btn-green { background: var(--green-d); color: #fff; }
+  .btn-green:hover { background: #9c2726; }
+  .btn-dark { background: var(--ink-2); color: #fff; }
+  .btn-dark:hover { background: #333; }
+  .btn-ghost { border-color: rgba(255,255,255,.85); color: #fff; background: transparent; }
+  .btn-ghost:hover { background: rgba(255,255,255,.12); }
+  .head-call { background: var(--green-d); color: #fff; padding: 12px 15px; font-size: 15px; white-space: nowrap; }
+  @media (max-width: 940px) { .nav { display: none; } }
+  @media (max-width: 560px) { .bar { height: 64px; } .lockup img { height: 46px; } .head-call { background: var(--green-d); padding: 11px 12px; font-size: 14px; } }
+
+  .hero { background: var(--ink); color: #fff; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 44px; align-items: center; padding-top: 46px; padding-bottom: 54px; }
+  @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 26px; padding-top: 28px; padding-bottom: 36px; } }
+  .kicker { font-weight: 800; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin: 0 0 12px; }
+  h1 { font: 700 clamp(34px, 4.6vw, 54px)/1.1 var(--head); margin: 0 0 16px; }
+  .hero p.sub { font-size: 18.5px; margin: 0 0 26px; color: #e1e5e1; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero figure { margin: 0; border: 5px solid var(--green); border-radius: 4px; }
+  .caps { list-style: none; padding: 0; margin: 0 0 26px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .caps li { border: 1.5px solid rgba(255,255,255,.55); border-radius: 4px; padding: 5px 10px; font-weight: 700; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; }
+  @media (max-width: 560px) { .caps { gap: 6px; } .caps li { font-size: 12.5px; padding: 4px 8px; } }
+  .hero figure img { width: 100%; }
+
+  .sos { background: var(--green-d); color: #fff; }
+  .sos .wrap { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; padding-top: 16px; padding-bottom: 16px; }
+  .sos p { margin: 0; font-size: 17px; }
+  .sos b { font-weight: 800; }
+
+  .trust { background: var(--ink-2); color: #fff; }
+  .trust ul { list-style: none; margin: 0 auto; padding: 14px 20px; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 8px 20px; font-weight: 700; font-size: 15px; }
+  .trust li::before { content: "\2713  "; color: var(--green); }
+  @media (max-width: 960px) { .trust ul { grid-template-columns: 1fr 1fr; justify-content: stretch; } }
+  @media (max-width: 460px) { .trust ul { grid-template-columns: 1fr; } }
+
+  section { padding: 68px 0; }
+  @media (max-width: 640px) { section { padding: 48px 0; } }
+  .tint { background: var(--pale); }
+  .eyebrow { font-weight: 800; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--green-d); margin: 0 0 8px; }
+  h2 { font: 700 clamp(28px, 3.4vw, 40px)/1.15 var(--head); margin: 0 0 14px; color: var(--ink); }
+  h3 { font: 700 19px/1.25 var(--head); margin: 0 0 6px; color: var(--ink); }
+  .intro { color: var(--muted); max-width: 760px; margin: 0 0 30px; font-size: 17.5px; }
+
+  .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 960px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .svc-grid { grid-template-columns: 1fr; } }
+  .svc { background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--green); border-radius: var(--radius); padding: 16px 18px; }
+  .svc p { margin: 0; font-size: 15px; color: var(--muted); }
+  .mats { margin: 22px 0 0; font-weight: 700; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .chips button { font: 700 14.5px/1 var(--sans); padding: 10px 14px; border-radius: 99px; border: 2px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
+  .chips button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  .gal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; align-items: start; }
+  @media (max-width: 860px) { .gal { grid-template-columns: 1fr 1fr; } }
+  .gal figure { margin: 0; background: var(--ink); border-radius: 4px; overflow: hidden; }
+  .gal img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+  .gal figcaption { color: #fff; padding: 8px 10px; font-weight: 700; font-size: 14px; line-height: 1.3; }
+  .gal figure[hidden] { display: none; }
+  .gal-more { margin-top: 18px; text-align: center; }
+
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  @media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: 24px; } }
+  .about img { border-radius: var(--radius); }
+  .about p { margin: 0 0 13px; }
+  .motto { font-weight: 800; font-size: 20px; color: var(--ink); border-left: 5px solid var(--green); padding-left: 14px; }
+
+  .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 46px; align-items: start; }
+  @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+  .cinfo { list-style: none; padding: 0; margin: 0; }
+  .cinfo li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .cinfo small { display: block; font-weight: 800; font-size: 12px; letter-spacing: .13em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+  .cinfo a, .cinfo .val { color: var(--ink); font-weight: 800; text-decoration: none; font-size: 18px; word-break: break-word; }
+  .hours { border-collapse: collapse; font-size: 16px; }
+  .hours td { padding: 2px 18px 2px 0; }
+  .open-now { display: inline-block; margin-top: 6px; font-weight: 800; font-size: 14px; padding: 3px 9px; border-radius: 4px; background: var(--pale); color: var(--muted); }
+  .open-now.is-open { background: var(--green-d); color: #fff; }
+  .form-card { background: var(--ink); color: #fff; border-radius: var(--radius); padding: 28px; border-top: 6px solid var(--green); }
+  .form-card h3 { color: #fff; font-size: 26px; margin: 0 0 4px; }
+  .form-card .hint { color: #d6dad6; font-size: 15.5px; margin: 0 0 18px; }
+  .field { margin-bottom: 14px; }
+  .field > label { display: block; font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+  .field select, .field input[type=text], .field input[type=tel], .field input[type=email], .field textarea { width: 100%; font: 400 16px/1.3 var(--sans); padding: 12px; border: 1.5px solid #858b86; border-radius: 5px; background: #fff; color: var(--text); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+  .form-card textarea { min-height: 92px; resize: vertical; }
+  .form-card .btn { width: 100%; }
+  .form-note { font-size: 14px; color: #d6dad6; margin: 10px 0 0; text-align: center; }
+
+  .site-foot { background: #0f0f0f; color: #c8ccc8; font-size: 15px; padding: 32px 0 24px; }
+  .site-foot a { color: #fff; white-space: nowrap; }
+  .foot-links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; }
+  .foot-links a { text-decoration: none; }
+  .copy { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
+
+  .callbar { display: none; }
+  @media (max-width: 760px) {
+    .callbar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; box-shadow: 0 -4px 16px rgba(0,0,0,.3); }
+    .callbar a { display: block; text-align: center; padding: 14px 4px; font-weight: 800; text-decoration: none; background: var(--green-d); color: #fff; }
+    .callbar a + a { background: var(--ink); color: #fff; }
+    body { padding-bottom: 54px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mock-note">Preview made for Neves Weld &amp; Fab, Inc. from the text and photos on their current site. Not live yet.</div>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="lockup" href="#top" aria-label="Neves Weld &amp; Fab, Inc., home"><img src="assets/img/logo.webp" alt="Neves Weld &amp; Fab Inc." width="360" height="220"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Gallery</a>
+      <a href="#baskets">Cone baskets</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn head-call" href="tel:+19164627100">(916) 462-7100</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Serving the greater Sacramento and Bay Area</p>
+        <h1>Superior Welding Services</h1>
+        <p class="sub">Our welders are detail-oriented craftsmen that can fulfill all of your welding and fabrication needs.</p>
+        <ul class="caps" aria-label="What we do">
+          <li>Welding</li><li>Fabrication</li><li>Sanitary process</li><li>Prototype development</li><li>CNC plasma cutting</li><li>Tube fabrication</li><li>Short run production</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-green" href="tel:+19164627100">Call (916) 462-7100</a>
+          <a class="btn btn-ghost" href="#quote">Get a free quote</a>
+        </div>
+      </div>
+      <figure><img src="assets/img/rack-welding.webp" alt="A welder in a hood welding beside a red ladder rack, sparks flying" width="750" height="500"></figure>
+    </div>
+  </div>
+
+  <div class="trust">
+    <ul class="wrap">
+      <li>Over 15 years of welding and fabrication</li>
+      <li>AWS and ASME certified</li>
+      <li>Steel, stainless, aluminum and exotics</li>
+      <li>Open 7 days, 9 am - 5 pm</li>
+    </ul>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">Services offered</p>
+      <h2>New work, installs and repairs</h2>
+      <p class="intro">Whether you are looking for the creation and installation of something new or repairs on existing pieces, Neves Weld &amp; Fab Inc. is happy to serve you. We do all materials, including exotics.</p>
+      <div class="svc-grid">
+        <article class="svc"><h3>Pipe welding</h3><p>Installation, repair, and maintenance of piping systems used in construction, water, oil and gas, manufacturing, and more.</p></article>
+        <article class="svc"><h3>Structural steel</h3><p>AWS and ASME certified in multiple processes, including but not limited to, GTAW, GMAW, SMAW, and FCAW.</p></article>
+        <article class="svc"><h3>Safety cone baskets</h3><p>Custom cone baskets made from lightweight aluminum or tough, durable steel. <a href="#baskets">See the baskets</a>.</p></article>
+        <article class="svc"><h3>Fabrication</h3><p>Sanitary process, prototype development, CNC plasma cutting, tube fabrication and short run production.</p></article>
+      </div>
+      <p class="mats">AWS-certified welders who specialize in steel, stainless steel, and aluminum.</p>
+    </div>
+  </section>
+
+  <section id="work" class="tint">
+    <div class="wrap">
+      <p class="eyebrow">Check out our work</p>
+      <h2>Gallery</h2>
+      <div class="chips" role="group" aria-label="Filter photos">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="welds" aria-pressed="false">Welds</button>
+        <button type="button" data-f="pipe" aria-pressed="false">Pipe</button>
+        <button type="button" data-f="field" aria-pressed="false">On the job</button>
+        <button type="button" data-f="baskets" aria-pressed="false">Cone baskets</button>
+      </div>
+      <div class="gal" id="gal">
+        <figure data-c="welds"><img src="assets/img/stainless-corner.webp" alt="A clean weld bead along an inside corner of stainless steel" width="585" height="757" loading="lazy"><figcaption>High quality welds</figcaption></figure>
+        <figure data-c="pipe"><img src="assets/img/pump-pipe.webp" alt="A welded stainless pipe run connected to a pump" width="600" height="800" loading="lazy"></figure>
+        <figure data-c="field"><img src="assets/img/rack-sparks.webp" alt="Welding on a truck rack at dusk, sparks lighting the hood" width="750" height="500" loading="lazy"></figure>
+        <figure data-c="welds"><img src="assets/img/flange-weld.webp" alt="A welded flange on a stainless pipe" width="547" height="800" loading="lazy"></figure>
+        <figure data-c="baskets"><img src="assets/img/cone-basket-lights.webp" alt="A cone basket with lights and red and white safety tape on a truck" width="600" height="800" loading="lazy"><figcaption>Safety cone basket</figcaption></figure>
+        <figure data-c="pipe"><img src="assets/img/roof-pipe.webp" alt="A welder on a rooftop welding a long pipe" width="450" height="800" loading="lazy"></figure>
+        <figure data-c="welds"><img src="assets/img/tig-closeup.webp" alt="Close-up of an even TIG weld on a round part" width="597" height="800" loading="lazy"></figure>
+        <figure data-c="field"><img src="assets/img/overhead-welding.webp" alt="A welder in a hood working overhead" width="750" height="500" loading="lazy"></figure>
+        <figure data-c="pipe"><img src="assets/img/trench-pipe.webp" alt="Welding a pipe in a trench, with the work truck parked above" width="600" height="800" loading="lazy"></figure>
+        <figure data-c="baskets"><img src="assets/img/cone-basket-road.webp" alt="A cone basket on a work truck on a rural road" width="600" height="800" loading="lazy"><figcaption>Safety cone basket</figcaption></figure>
+        <figure data-c="welds"><img src="assets/img/tig-plate.webp" alt="A weld bead along stainless plate with a stamped number" width="800" height="799" loading="lazy"></figure>
+        <figure data-c="field"><img src="assets/img/night-welding.webp" alt="A welder working on a truck rack after dark" width="750" height="500" loading="lazy"></figure>
+        <figure data-c="welds"><img src="assets/img/flange-weld-2.webp" alt="A flange welded to a stainless pipe, seen from above" width="600" height="800" loading="lazy"></figure>
+        <figure data-c="field"><img src="assets/img/glove-closeup.webp" alt="Close-up of a gloved hand guiding a weld" width="750" height="500" loading="lazy"></figure>
+        <figure data-c="baskets"><img src="assets/img/cone-basket-truck.webp" alt="A black steel cone basket mounted on the back of a pickup" width="600" height="800" loading="lazy"><figcaption>Safety cone basket</figcaption></figure>
+        <figure data-c="field"><img src="assets/img/night-arc.webp" alt="A bright welding arc on a frame at night" width="750" height="500" loading="lazy"></figure>
+        <figure data-c="field"><img src="assets/img/rack-welding.webp" alt="Welding beside a red ladder rack" width="750" height="500" loading="lazy"></figure>
+      </div>
+      <div class="gal-more"><button class="btn btn-dark" type="button" id="more">Show all 17 photos</button></div>
+    </div>
+  </section>
+
+  <section id="baskets">
+    <div class="wrap about">
+      <img src="assets/img/cone-basket-lights.webp" alt="Aluminum safety cone basket with lights on the back of a work truck" width="600" height="800" loading="lazy">
+      <div>
+        <p class="eyebrow">Safety cone baskets</p>
+        <h2>Built for traffic control crews</h2>
+        <p>We manufacture cone baskets to increase workers' safety. Our baskets give you a full 180 degrees to place cones, decrease setup time, and reduce exposure to traffic.</p>
+        <p>These custom cone baskets are made from lightweight aluminum or tough, durable steel. Hookup to any standard arrow board trailer for jobsite efficiency. These baskets are durable, lightweight, and removable with the ability to tow an arrow board.</p>
+        <p><a class="btn btn-dark" href="#quote">Ask about a cone basket</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="tint">
+    <div class="wrap about">
+      <img src="assets/img/stainless-corner.webp" alt="A clean stainless steel corner weld" width="585" height="757" loading="lazy">
+      <div>
+        <p class="eyebrow">About us</p>
+        <h2>Experienced Welding Services</h2>
+        <p>With over 15 years of welding and fabrication experience, we can create custom pieces for your home or business. AWS-certified welders who specialize in steel, stainless steel, and aluminum will complete your project with the utmost attention to detail.</p>
+        <p>We are AWS and ASME certified in multiple processes, including but not limited to, GTAW, GMAW, SMAW, and FCAW. With precision and attention to detail, we ensure strong, durable welds that meet all industry standards and specifications.</p>
+        <p class="motto">We get the job done right.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact us</p>
+        <h2>Tell us about your job and get a free quote</h2>
+        <ul class="cinfo">
+          <li><small>Give us a call</small><a href="tel:+19164627100">(916) 462-7100</a></li>
+          <li><small>Email</small><a href="mailto:nevesweldnfab@gmail.com">nevesweldnfab@gmail.com</a></li>
+          <li><small>Service area</small><span class="val">Serving the greater Sacramento and Bay Area</span></li>
+          <li><small>Hours</small>
+            <table class="hours"><tr><td>Every day</td><td>9:00 am - 5:00 pm</td></tr></table>
+            <span class="open-now" id="open-now" hidden></span>
+          </li>
+        </ul>
+      </div>
+      <form class="form-card" id="quote" novalidate>
+        <h3>Get a free quote</h3>
+        <p class="hint">Drawings, photos or measurements help: you can attach them in your email before sending.</p>
+        <div class="two">
+          <div class="field"><label for="f-name">Name</label><input type="text" id="f-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="f-phone">Phone</label><input type="tel" id="f-phone" name="phone" required autocomplete="tel"></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="f-item">Type of work</label>
+            <select id="f-item" name="item"><option>Pipe welding</option><option>Structural steel</option><option>Safety cone basket</option><option>Sanitary process</option><option>Prototype development</option><option>CNC plasma cutting</option><option>Tube fabrication</option><option>Short run production</option><option>Repair on an existing piece</option><option>Something else</option></select>
+          </div>
+          <div class="field"><label for="f-mat">Material</label>
+            <select id="f-mat" name="material"><option>Not sure</option><option>Steel</option><option>Stainless steel</option><option>Aluminum</option><option>Exotic</option></select>
+          </div>
+        </div>
+        <div class="field"><label for="f-area">Where is the job?</label><input type="text" id="f-area" name="area" placeholder="City or job site" autocomplete="address-level2"></div>
+        <div class="field"><label for="f-msg">Describe your job</label><textarea id="f-msg" name="details" placeholder="What you need, rough sizes, quantity, timing..."></textarea></div>
+        <button class="btn btn-green" type="submit">Send job details</button>
+        <p class="form-note" id="f-note">Opens your email app with the details filled in. Or call (916) 462-7100.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div><b style="color:#fff">Neves Weld &amp; Fab, Inc.</b> · Serving the greater Sacramento and Bay Area<br><a href="tel:+19164627100">(916) 462-7100</a> · <a href="mailto:nevesweldnfab@gmail.com">nevesweldnfab@gmail.com</a></div>
+    <nav class="foot-links" aria-label="Footer"><a href="#services">Services</a><a href="#work">Gallery</a><a href="#baskets">Cone baskets</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="copy">© <span id="yr">2026</span> Neves Weld &amp; Fab, Inc.</div>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+19164627100">Call (916) 462-7100</a><a href="#quote">Free quote</a></div>
+
+<script>
+const $ = id => document.getElementById(id);
+// Gallery: 8 photos at first, "Show all" opens the rest; the chips filter by kind of work.
+const figs = [...document.querySelectorAll("#gal figure")];
+let all = false, filt = "all";
+function showGal() {
+  let n = 0;
+  for (const f of figs) {
+    const match = filt === "all" || f.dataset.c === filt;
+    f.hidden = !match || (!all && filt === "all" && n >= 8);
+    if (match) n++;
+  }
+  $("more").parentNode.hidden = all || filt !== "all";
+}
+document.querySelectorAll(".chips button").forEach(b => b.addEventListener("click", () => {
+  filt = b.dataset.f;
+  document.querySelectorAll(".chips button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  showGal();
+}));
+$("more").addEventListener("click", () => { all = true; showGal(); });
+showGal();
+
+// "Open now" from their posted hours (every day 9-5), in the shop's own time zone.
+function openNow(d) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", hour12: false }).formatToParts(d).map(x => [x.type, x.value]));
+  const h = +p.hour % 24;
+  return h >= 9 && h < 17;
+}
+const on = $("open-now");
+on.hidden = false;
+on.classList.toggle("is-open", openNow(new Date()));
+on.textContent = openNow(new Date()) ? "Open now" : "Closed now · opens 9 am";
+
+// Quote request: opens the visitor's email app addressed to Neves Weld & Fab. Swap for a form service when the site goes live.
+function reqMailto(f) {
+  const v = id => $(id).value.trim();
+  const item = $("f-item").value;
+  const lines = [`Name: ${v("f-name")}`, `Phone: ${v("f-phone")}`, `Type of work: ${item}`, `Material: ${$("f-mat").value}`];
+  if (v("f-area")) lines.push(`Job location: ${v("f-area")}`);
+  if (v("f-msg")) lines.push("", v("f-msg"));
+  return "mailto:nevesweldnfab@gmail.com?subject=" + encodeURIComponent(`Quote request: ${item} (${v("f-name")})`) + "&body=" + encodeURIComponent(lines.join("\n"));
+}
+$("quote").addEventListener("submit", e => {
+  e.preventDefault();
+  const note = $("f-note");
+  if (!$("f-name").value.trim()) { note.textContent = "Please add your name."; $("f-name").focus(); return; }
+  if (!$("f-phone").value.trim()) { note.textContent = "Please add a phone number so we can reach you."; $("f-phone").focus(); return; }
+  note.textContent = "Opening your email app...";
+  window.location.href = reqMailto(e.target);
+});
+$("yr").textContent = new Date().getFullYear();
+</script>
+<script defer src="../count.js"></script>
+</body>
+</html>
