@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PREVIEW: remove this robots tag and the .mock-note banner when the site goes live. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Eddie's Marine Service | Mercury MerCruiser Service in Parker, AZ</title>
+<meta name="description" content="Parker's only certified MerCruiser dealer and service center. Mercury certified technicians, annual boat service, a fully stocked dock store and boat storage. 928-669-2219.">
+<meta name="theme-color" content="#180060">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eddie's Marine Service: Mercury MerCruiser service, Parker, AZ">
+<meta property="og:description" content="Mercury certified technicians, a fully stocked dock store and the largest selection of propellers on the river.">
+<meta property="og:image" content="assets/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Eddie's Marine Service",
+  "description": "Mercury MerCruiser certified boat service center with a dock store and boat storage in Parker, Arizona.",
+  "telephone": "+1-928-669-2219",
+  "email": "eddiesmarineservice@yahoo.com",
+  "url": "https://www.eddiesmarineservice.com/",
+  "image": "assets/share.jpg",
+  "address": { "@type": "PostalAddress", "streetAddress": "417 S. California Avenue", "addressLocality": "Parker", "addressRegion": "AZ", "postalCode": "85344", "addressCountry": "US" },
+  "openingHours": ["Tu-Fr 09:00-16:00", "Sa 09:00-14:00"]
+}
+</script>
+<style>
+  /* Colors from their header logo (README.md): --navy #180060 the logo lettering; --gold #e0b020 the logo yellow (their address box is
+     yellow on black); --river #306090 the river in their header photo. --river-d is a darker shade for text and buttons (WCAG AA). */
+  :root {
+    --red: #180060;
+    --red-d: #180060;
+    --red-dd: #0c0033;
+    --gold: #e0b020;
+    --gold-d: #245080;
+    --orange: #e0b020;
+    --cream: #eef4fa;
+    --ink: #120a33;
+    --text: #1f2433;
+    --muted: #4a5266;
+    --line: #d6e2ee;
+    --radius: 6px;
+    --sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --head: "Archivo Black", "Arial Black", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  body { margin: 0; font: 400 17px/1.6 var(--sans); color: var(--text); background: #fff; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--red-d); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  @media (max-width: 480px) { .wrap { padding: 0 16px; } }
+  .skip { position: absolute; left: -999px; top: 8px; background: #fff; padding: 8px 12px; z-index: 100; }
+  .skip:focus { left: 8px; }
+  :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  .mock-note { background: #fff4d6; color: #5c4400; font-size: 14px; text-align: center; padding: 7px 16px; border-bottom: 1px solid #ecd9a0; }
+
+  .site-head { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 4px solid var(--red); box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+  .bar { display: flex; align-items: center; gap: 24px; height: 72px; }
+  .lockup { margin-right: auto; text-decoration: none; color: var(--red-d); line-height: 1.05; }
+  .lockup b { display: block; font: 400 24px/1 var(--head); letter-spacing: .01em; }
+  .lockup span { display: block; font: 700 13px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-d); margin-top: 3px; }
+  .nav { display: flex; gap: 22px; }
+  .nav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 16px; }
+  .nav a:hover { color: var(--red-d); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; font: 700 17px/1 var(--sans); text-decoration: none; padding: 15px 22px; border-radius: var(--radius); border: 2px solid transparent; cursor: pointer; }
+  .btn-red { background: var(--red-d); color: #fff; }
+  .btn-red:hover { background: var(--red-dd); }
+  .btn-line { border-color: var(--red-d); color: var(--red-d); background: #fff; }
+  .btn-line:hover { background: #eef0fb; }
+  .head-call { padding: 12px 15px; font-size: 16px; white-space: nowrap; }
+  @media (max-width: 900px) { .nav { display: none; } }
+  @media (max-width: 560px) { .bar { height: 62px; gap: 10px; } .lockup b { font-size: 17px; } .lockup span { font-size: 10.5px; letter-spacing: .1em; } .head-call { padding: 10px 10px; font-size: 15px; } }
+
+  .hero { background: var(--cream); border-bottom: 1px solid var(--line); }
+  .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 44px; align-items: center; padding-top: 50px; padding-bottom: 54px; }
+  @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 24px; padding-top: 28px; padding-bottom: 34px; } }
+  .kicker { font: 700 14px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-d); margin: 0 0 12px; }
+  h1 { font: 400 clamp(32px, 4.4vw, 50px)/1.1 var(--head); margin: 0 0 16px; color: var(--ink); }
+  h1 em { font-style: normal; color: var(--red-d); }
+  .hero p.sub { font-size: 19px; margin: 0 0 26px; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .badge { background: #fff; border: 2px solid var(--red); border-radius: 10px; padding: 26px 24px 22px; text-align: center; box-shadow: 0 10px 28px rgba(24,0,96,.14); }
+  .badge img { margin: 0 auto 14px; }
+  .badge p { margin: 0; font-weight: 700; color: var(--ink); }
+  .badge small { display: block; color: var(--muted); font-size: 15px; margin-top: 4px; }
+
+  .facts { background: var(--gold); color: #fff; }
+  .facts ul { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 22px; padding-top: 16px; padding-bottom: 16px; }
+  @media (max-width: 860px) { .facts ul { grid-template-columns: 1fr 1fr; } }
+  .facts li { font-weight: 700; font-size: 16.5px; line-height: 1.3; padding-left: 26px; position: relative; color: #1a1400; }
+  .facts li::before { content: ""; position: absolute; left: 0; top: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 5px var(--red-d); }
+
+  section { padding: 64px 0; }
+  @media (max-width: 640px) { section { padding: 46px 0; } }
+  .tint { background: var(--cream); }
+  .eyebrow { font: 700 14px/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--red-d); margin: 0 0 8px; }
+  h2 { font: 400 clamp(28px, 3.4vw, 38px)/1.15 var(--head); margin: 0 0 14px; color: var(--ink); }
+  h3 { font: 700 21px/1.25 var(--sans); margin: 0 0 6px; color: var(--ink); }
+  .intro { color: var(--muted); max-width: 760px; margin: 0 0 28px; font-size: 18px; }
+
+  .ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+  @media (max-width: 860px) { .ways { grid-template-columns: 1fr; } }
+  .way { display: block; text-decoration: none; color: var(--text); background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--red-d); border-radius: var(--radius); padding: 20px 22px; }
+  .way:hover { border-color: var(--red-d); }
+  .way h3 { color: var(--red-d); }
+  .way p { margin: 0 0 10px; color: var(--muted); }
+  .way span { font-weight: 700; color: var(--ink); }
+
+  .ask { display: grid; grid-template-columns: .9fr 1.1fr; gap: 44px; align-items: start; }
+  @media (max-width: 900px) { .ask { grid-template-columns: 1fr; gap: 24px; } }
+  .ticks { list-style: none; padding: 0; margin: 0 0 18px; }
+  .ticks li { padding: 9px 0 9px 30px; border-bottom: 1px solid var(--line); position: relative; }
+  .ticks li::before { content: ""; position: absolute; left: 4px; top: 17px; width: 12px; height: 7px; border-left: 3px solid var(--red-d); border-bottom: 3px solid var(--red-d); transform: rotate(-45deg); }
+  .form-card { background: #fff; border: 2px solid var(--ink); border-radius: var(--radius); padding: 26px; border-top: 8px solid var(--red-d); }
+  .form-card h3 { font: 400 26px/1.2 var(--head); margin: 0 0 4px; }
+  .form-card .hint { color: var(--muted); font-size: 16px; margin: 0 0 18px; }
+  .field { margin-bottom: 14px; }
+  .field > label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 6px; }
+  .field select, .field input[type=text], .field input[type=tel], .field textarea { width: 100%; font: 400 16px/1.3 var(--sans); padding: 12px; border: 1.5px solid #8c826c; border-radius: 5px; background: #fff; color: var(--text); }
+  .three { display: grid; grid-template-columns: .7fr 1.3fr; gap: 12px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+  .form-card textarea { min-height: 84px; resize: vertical; }
+  .form-card .btn { width: 100%; }
+  .form-note { font-size: 14.5px; color: var(--muted); margin: 10px 0 0; text-align: center; }
+
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; }
+  @media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: 20px; } }
+  .about blockquote { margin: 0; padding: 18px 22px; background: #fff; border-left: 6px solid var(--gold); font-size: 19px; font-weight: 600; color: var(--ink); }
+  .pay { display: flex; align-items: center; gap: 12px; margin-top: 18px; color: var(--muted); }
+
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 46px; align-items: start; }
+  @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; gap: 24px; } }
+  .cinfo { list-style: none; padding: 0; margin: 0; }
+  .cinfo li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .cinfo small { display: block; font: 700 13px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+  .cinfo a, .cinfo .val { color: var(--ink); font-weight: 700; text-decoration: none; font-size: 18px; word-break: break-word; }
+  .hours { background: var(--gold); color: #1a1400; border-radius: var(--radius); padding: 24px 26px; }
+  .hours h3 { font: 400 24px/1.2 var(--head); color: #1a1400; margin: 0 0 10px; }
+  .hours p { margin: 0 0 6px; font-size: 18px; font-weight: 600; }
+  .status { display: inline-block; margin-top: 10px; background: #fff; color: var(--ink); font-weight: 700; padding: 6px 12px; border-radius: 99px; font-size: 15.5px; }
+  .status.open { color: #155c15; }
+  .hours .btn { margin-top: 16px; background: var(--ink); color: #fff; }
+
+  .site-foot { background: var(--ink); color: #e6ddc6; font-size: 15.5px; padding: 32px 0 24px; border-top: 4px solid var(--red); }
+  .site-foot a { color: #fff; white-space: nowrap; }
+  .foot-links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; }
+  .foot-links a { text-decoration: none; }
+  .copy { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); }
+
+  .callbar { display: none; }
+  @media (max-width: 760px) {
+    .callbar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; box-shadow: 0 -4px 16px rgba(0,0,0,.25); }
+    .callbar a { display: block; text-align: center; padding: 14px 4px; font: 700 17px/1.2 var(--sans); text-decoration: none; background: var(--red-d); color: #fff; }
+    .callbar a + a { background: var(--gold); color: #1a1400; }
+    body { padding-bottom: 56px; }
+  }
+  .hero-img { border-radius: 8px; overflow: hidden; box-shadow: 0 10px 28px rgba(24,0,96,.18); background: #fff; }
+  .hero-img figcaption { font-size: 14.5px; color: var(--muted); padding: 8px 12px; }
+  .storage { background: var(--red-d); color: #fff; border-radius: 8px; padding: 24px 26px; margin-top: 30px; }
+  .storage h3 { color: var(--gold); font: 400 24px/1.2 var(--head); }
+  .storage p { margin: 0 0 12px; }
+  .storage .btn { background: var(--gold); color: #1a1400; }
+  .photos { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0; }
+  .photos img { border-radius: 6px; border: 1px solid var(--line); }
+  .brands { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; margin-top: 18px; }
+  .brands img { max-height: 64px; width: auto; }
+  .checklist { columns: 2; column-gap: 34px; }
+  @media (max-width: 760px) { .checklist { columns: 1; } }
+  .checklist li { break-inside: avoid; }
+  .yelp { margin-top: 18px; }
+  .hero-img { margin: 0; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mock-note">Preview made for Eddie's Marine Service from the text and pictures on their current site. Not live yet.</div>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="lockup" href="#top" aria-label="Eddie's Marine Service, home"><b>Eddie's Marine</b><span>Service · Parker, Arizona</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#service">Service</a>
+      <a href="#store">Dock store</a>
+      <a href="#storage">Boat storage</a>
+      <a href="#contact">Hours &amp; contact</a>
+    </nav>
+    <a class="btn btn-red head-call" href="tel:+19286692219">928-669-2219</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Parker, Arizona · Mercury MerCruiser certified</p>
+        <h1>Parker's only certified <em>MerCruiser</em> dealer and service center.</h1>
+        <p class="sub">Our Mercury certified technicians work to assure that your boating experiences will be trouble free, providing your friends and family with a great weekend on the water.</p>
+        <div class="actions">
+          <a class="btn btn-red" href="#request">Request service</a>
+          <a class="btn btn-line" href="tel:+19286692219">Call 928-669-2219</a>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <img src="assets/img/header.webp" alt="The Eddie's Marine Service logo beside the river at Parker" width="800" height="180">
+        <img src="assets/img/shop-front.webp" alt="The Eddie's Marine Service shop with boats out front" width="800" height="127">
+        <figcaption>417 S. California Avenue, Parker</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="facts">
+    <ul class="wrap">
+      <li>Mercury certified technicians</li>
+      <li>Fully stocked dock store</li>
+      <li>Largest selection of propellers on the river</li>
+      <li>Boat storage available</li>
+    </ul>
+  </div>
+
+  <section id="service">
+    <div class="wrap">
+      <p class="eyebrow">Service</p>
+      <h2>What is an annual service?</h2>
+      <p class="intro">An annual service at Eddies Marine Service means assuring that your boat is ready for a trouble free boating season. From bow to aft and the trailer underneath, we make sure that you know that your boat is in order. Below is a short version of the points we check during an annual service.</p>
+      <ul class="ticks checklist">
+        <li>Check all power leads and electrical connections.</li>
+        <li>Compression test of all cylinders, results included on your invoice.</li>
+        <li>Drive is removed and engine coupler, U joint, gimbal bearing and bellows inspected.</li>
+        <li>Engine alignment is tested and engine mount torque is checked.</li>
+        <li>Water pump impeller is replaced.</li>
+        <li>Drive is serviced and drive gear lube is changed.</li>
+        <li>Batteries will be load tested, charged if necessary and terminals checked.</li>
+        <li>Change oil, oil filter, fuel/water separating filter and any in line fuel filters.</li>
+        <li>Tune up engine, change spark plugs, distributor cap and rotor as needed.</li>
+        <li>Inspect water circulation pump, check all hoses and clamps.</li>
+        <li>Check for water, oil and fuel leaks.</li>
+        <li>Operate bilge pump and blower motor.</li>
+        <li>All fluids are filled to top levels.</li>
+        <li>Start and run engine, checking again for leaks.</li>
+        <li>Test shifting operation and check gauge calibrations.</li>
+        <li>Trailer wheel bearings greased and tire pressure checked.</li>
+      </ul>
+
+      <div class="ask" style="margin-top:34px">
+        <div>
+          <h3>No surprises on the bill</h3>
+          <p class="fine">You will be contacted about any serious problems with your boat and given the opportunity to have those problems repaired. Any repairs needed will always be noted on your invoice.</p>
+          <img src="assets/img/service-bay.webp" alt="Boats in the Eddie's Marine Service shop" width="232" height="194" loading="lazy" style="border-radius:6px;margin:16px 0">
+          <a class="btn btn-line" href="tel:+19286692219">Call 928-669-2219</a>
+        </div>
+        <form class="form-card" id="request" novalidate>
+          <h3>Request service</h3>
+          <p class="hint">Please let us know of any additional work you would like completed or problems you have noticed with your boat.</p>
+          <div class="two">
+            <div class="field"><label for="f-boat">Boat (year, make)</label><input type="text" id="f-boat" name="boat"></div>
+            <div class="field"><label for="f-engine">Engine / drive</label><input type="text" id="f-engine" name="engine"></div>
+          </div>
+          <div class="field"><label for="f-need">What do you need?</label>
+            <select id="f-need" name="need"><option>Annual service</option><option>Repair</option><option>Parts or propeller</option><option>Boat storage</option><option>Something else</option></select>
+          </div>
+          <div class="two">
+            <div class="field"><label for="f-name">Name</label><input type="text" id="f-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="f-phone">Phone</label><input type="tel" id="f-phone" name="phone" required autocomplete="tel"></div>
+          </div>
+          <div class="field"><label for="f-msg">Problems you've noticed or extra work</label><textarea id="f-msg" name="details"></textarea></div>
+          <button class="btn btn-red" type="submit">Send service request</button>
+          <p class="form-note" id="f-note">Opens your email app with the details filled in. Or call 928-669-2219.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="store" class="tint">
+    <div class="wrap about">
+      <div>
+        <p class="eyebrow">Dock store</p>
+        <h2>The largest selection of propellers on the river</h2>
+        <p class="said">We stock Mercruiser, Volvo, OMC Outdrive and Ski Boat propellers. Eddies is proud to offer Mercury, Quicksilver, Solas and ACME Ski brand propellers.</p>
+        <p class="said">We keep the emergency Mercruiser parts you need in stock at all times. Whether it's an impeller or a starter motor we can help get you back on the water.</p>
+        <div class="brands">
+          <img src="assets/img/mercury.webp" alt="Mercury MerCruiser" width="374" height="83" loading="lazy">
+          <img src="assets/img/acme.webp" alt="ACME Propellers" width="271" height="77" loading="lazy">
+          <img src="assets/img/solas.webp" alt="Solas propellers" width="313" height="80" loading="lazy">
+        </div>
+      </div>
+      <div>
+        <ul class="ticks">
+          <li>We have box anchors! Where other anchors fail, the box anchor excels and will hold your boat right where you left it.</li>
+          <li>We also carry large and small shore stakes.</li>
+          <li>Hardware for your boat or bimini top, dock lines, anchor lines, Polyform boat fenders, trailer and towing supplies.</li>
+          <li>We carry a full line of products so that you can comply with Coast Guard regulations: life jackets, bow and aft lights, blower motors, fire extinguishers, first aid kits, horns and orange "skier down" flags.</li>
+          <li>We have the quick fix items you need: electrical, hull repair, trailering supplies, and bilge pumps.</li>
+        </ul>
+        <div class="photos">
+          <img src="assets/img/store-1.webp" alt="Shelves of boat hardware in the dock store" width="177" height="122" loading="lazy">
+          <img src="assets/img/store-2.webp" alt="Life jackets, fenders and gear in the dock store" width="170" height="147" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="storage">
+    <div class="wrap">
+      <div class="storage">
+        <h3>Boat storage available</h3>
+        <p>30' &amp; 40' individual storage units, 11' wide. Six month lease required.</p>
+        <a class="btn" href="tel:+19286692219">Ask about a unit: 928-669-2219</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="tint">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact us</p>
+        <h2>At Eddies, we sell peace of mind</h2>
+        <ul class="cinfo">
+          <li><small>Phone</small><a href="tel:+19286692219">928-669-2219</a></li>
+          <li><small>Email</small><a href="mailto:eddiesmarineservice@yahoo.com">eddiesmarineservice@yahoo.com</a></li>
+          <li><small>Address</small><a href="https://www.google.com/maps/search/?api=1&amp;query=417+S+California+Ave+Parker+AZ+85344">417 S. California Avenue, Parker, Arizona 85344</a></li>
+        </ul>
+        <p class="yelp"><a href="https://www.yelp.com/biz/eddies-marine-service-parker">Check out Eddie's Marine Service on Yelp</a></p>
+      </div>
+      <div class="hours">
+        <h3>Winter hours</h3>
+        <p>Tuesday - Friday: 9 - 4</p>
+        <p>Saturday: 9 - 2</p>
+        <p>Sunday &amp; Monday: Closed</p>
+        <span class="status" id="status" hidden></span><br>
+        <a class="btn" href="tel:+19286692219">Call 928-669-2219</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div><b style="color:#fff">Eddie's Marine Service</b> · 417 S. California Avenue, Parker, AZ 85344<br><a href="tel:+19286692219">928-669-2219</a> · <a href="mailto:eddiesmarineservice@yahoo.com">eddiesmarineservice@yahoo.com</a></div>
+    <nav class="foot-links" aria-label="Footer"><a href="#service">Service</a><a href="#store">Dock store</a><a href="#storage">Boat storage</a><a href="#contact">Hours &amp; contact</a><a href="http://www.facebook.com/pages/Eddies-Marine-Service/193094934051549">Facebook</a></nav>
+    <div class="copy">© <span id="yr">2026</span> Eddie's Marine Service</div>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+19286692219">Call 928-669-2219</a><a href="#request">Request service</a></div>
+
+<script>
+const $ = id => document.getElementById(id);
+// Open / closed sign from their posted winter hours (Tue-Fri 9-4, Sat 9-2), in Parker time (Arizona has no daylight saving).
+function openNow(d) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Phoenix", weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" })
+    .formatToParts(d).map(x => [x.type, x.value]));
+  const m = +p.hour * 60 + +p.minute;
+  if (["Tue", "Wed", "Thu", "Fri"].includes(p.weekday)) return m >= 540 && m < 960;
+  if (p.weekday === "Sat") return m >= 540 && m < 840;
+  return false;
+}
+const st = $("status");
+const isOpen = openNow(new Date());
+st.textContent = isOpen ? "Open now" : "Closed now";
+st.classList.toggle("open", isOpen);
+st.hidden = false;
+// Service request: opens the visitor's email app addressed to Eddie's. Swap for a form service when the site goes live.
+function reqMailto() {
+  const v = id => $(id).value.trim();
+  const need = $("f-need").value;
+  const lines = [`Need: ${need}`, `Boat: ${v("f-boat") || "-"}`, `Engine / drive: ${v("f-engine") || "-"}`, `Name: ${v("f-name")}`, `Phone: ${v("f-phone")}`];
+  if (v("f-msg")) lines.push("", v("f-msg"));
+  return "mailto:eddiesmarineservice@yahoo.com?subject=" + encodeURIComponent(`Service request: ${need}${v("f-boat") ? " - " + v("f-boat") : ""}`) + "&body=" + encodeURIComponent(lines.join("\n"));
+}
+$("request").addEventListener("submit", e => {
+  e.preventDefault();
+  const note = $("f-note");
+  for (const [id, msg] of [["f-name", "Please add your name."], ["f-phone", "Please add a phone number so we can reach you."]]) {
+    if (!$(id).value.trim()) { note.textContent = msg; $(id).focus(); return; }
+  }
+  note.textContent = "Opening your email app...";
+  window.location.href = reqMailto();
+});
+$("yr").textContent = new Date().getFullYear();
+</script>
+<script defer src="../count.js"></script>
+</body>
+</html>
